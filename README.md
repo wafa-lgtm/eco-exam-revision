@@ -16,3 +16,5 @@ Unofficial student revision site. It is built from course handouts and automatic
 ## Files
 
 `content.js` and `extra.js` hold the lessons, `bank.js` and `bank_patch.js` the questions and cards, `app.js` the app, `style.css` the design.
+
+Icons are [Phosphor](https://phosphoricons.com) (MIT). The font is Plus Jakarta Sans (SIL Open Font License, see `fonts/LICENSE.txt`).
