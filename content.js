@@ -14,7 +14,7 @@ const LESSONS=[
   P("From Greek: <b>oikos</b> (house) + <b>nomos</b> (to manage). Economics = managing the house.","Du grec : <b>oikos</b> (maison) + <b>nomos</b> (gérer). L'économie = la gestion de la maison."),
   P("A <b>social science</b> that studies how a society <b>produces, allocates, distributes and consumes</b> wealth.","Une <b>science sociale</b> qui étudie comment une société <b>produit, répartit, distribue et consomme</b> les richesses."),
   P("It also looks at <b>prices and markets</b>.","Elle s'intéresse aussi aux <b>prix et aux marchés</b>.")],
-  P("P-R-D-C: <b>P</b>roduce it, <b>R</b>ation it, <b>D</b>eliver it, <b>C</b>onsume it. Picture one loaf of bread going through your house.","P-R-D-C : on <b>p</b>roduit, on <b>r</b>épartit, on <b>d</b>istribue, on <b>c</b>onsomme. Imagine un pain qui traverse ta maison.")),
+  P("P-A-D-C: <b>P</b>roduce it, <b>A</b>llocate it, <b>D</b>istribute it, <b>C</b>onsume it. Picture one loaf of bread going through your house.","P-R-D-C : on <b>p</b>roduit, on <b>r</b>épartit, on <b>d</b>istribue, on <b>c</b>onsomme. Imagine un pain qui traverse ta maison.")),
  q(P("« Nomos » means:","« Nomos » signifie :"),[P("House","Maison"),P("To manage, administer","Gérer, administrer"),P("Wealth","Richesse"),P("Market","Marché")],1,P("Oikos = house, nomos = manage.","Oikos = maison, nomos = gérer.")),
  recall(P("Type the four things economics studies about wealth.","Écris les quatre choses que l'économie étudie sur les richesses."),[
   [P("Production","Production"),"produ"],[P("Allocation","Répartition"),"alloc|repart"],[P("Distribution","Distribution"),"distrib"],[P("Consumption","Consommation"),"consum|consom"]])
@@ -36,7 +36,7 @@ const LESSONS=[
   P("<b>Sectors</b>: trade and distribution, banking and insurance, education and health, administration, communication and media, tourism, industry.","<b>Domaines</b> : commerce et distribution, banque et assurance, éducation et santé, administration, communication et médias, tourisme, industrie."),
   P("It drives <b>growth, productivity, competitiveness, innovation</b>.","Elle favorise la <b>croissance, la productivité, la compétitivité, l'innovation</b>."),
   P("Characteristics: <b>dematerialisation, connectivity, innovation, automation, globalisation</b>.","Caractéristiques : <b>dématérialisation, connectivité, innovation, automatisation, mondialisation</b>.")],
-  P("« <b>D</b>igital <b>C</b>ats <b>I</b>nvade <b>A</b>ll <b>M</b>arkets »: D-C-I-A-M.","D-C-I-A-M : <b>D</b>es <b>C</b>hats <b>I</b>nvitent <b>A</b>u <b>M</b>arché.")),
+  P("« <b>D</b>igital <b>C</b>ats <b>I</b>nvade <b>A</b>ll <b>G</b>ardens »: D-C-I-A-G.","D-C-I-A-M : <b>D</b>es <b>C</b>hats <b>I</b>nvitent <b>A</b>u <b>M</b>arché.")),
  recall(P("Name the 5 characteristics of the digital economy.","Cite les 5 caractéristiques de l'économie numérique."),[
   [P("Dematerialisation","Dématérialisation"),"demat"],[P("Connectivity","Connectivité"),"connect|connex"],[P("Innovation","Innovation"),"innov"],[P("Automation","Automatisation"),"automat"],[P("Globalisation","Mondialisation"),"global|mondial"]])
 ]},
@@ -205,7 +205,7 @@ const LESSONS=[
 {id:"l14",c:3,t:P("Veille: steps, tools, link","La veille : étapes, outils, lien"),steps:[
  teach(P("6 steps","6 étapes"),[
   P("<b>Define</b> needs → <b>Collect</b> → <b>Sort and verify</b> → <b>Analyse</b> → <b>Share</b> → <b>Act and evaluate</b>.","<b>Définir</b> les besoins → <b>Collecter</b> → <b>Trier et vérifier</b> → <b>Analyser</b> → <b>Diffuser</b> → <b>Agir et évaluer</b>.")],
-  P("D-C-T-A-D-A: « <b>D</b>es <b>C</b>hats <b>T</b>ristes <b>A</b>dorent <b>D</b>anser <b>A</b>illeurs ».","D-C-T-A-D-A : « <b>D</b>es <b>C</b>hats <b>T</b>ristes <b>A</b>dorent <b>D</b>anser <b>A</b>illeurs ».")),
+  P("D-C-S-A-S-A: « <b>D</b>ogs <b>C</b>hase <b>S</b>quirrels <b>A</b>nd <b>S</b>nakes <b>A</b>round ».","D-C-T-A-D-A : « <b>D</b>es <b>C</b>hats <b>T</b>ristes <b>A</b>dorent <b>D</b>anser <b>A</b>illeurs ».")),
  order(P("Rebuild the 6 steps.","Reconstruis les 6 étapes."),[P("Define needs","Définir les besoins"),P("Collect","Collecter"),P("Sort and verify","Trier et vérifier"),P("Analyse","Analyser"),P("Share results","Diffuser"),P("Act and evaluate","Agir et évaluer")]),
  flip(P("Tools","Les outils"),[
   [P(ICON("search"),ICON("search")),P("Search engines","Moteurs de recherche")],[P(ICON("people"),ICON("people")),P("Professional networks (LinkedIn)","Réseaux professionnels (LinkedIn)")],[P(ICON("bell"),ICON("bell")),P("Newsletters and alerts","Newsletters et alertes")],[P(ICON("reports"),ICON("reports")),P("Economic and sector reports","Rapports économiques et sectoriels")],[P(ICON("antenna"),ICON("antenna")),P("Market monitoring software","Logiciels de surveillance")],[P(ICON("chart"),ICON("chart")),P("Data analysis tools","Outils d'analyse de données")]]),
